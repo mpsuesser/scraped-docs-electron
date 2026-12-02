@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/share-menu
 title: "Share Menu"
 description: ""
-access_date: 2026-12-02T16:18:39.399Z
-current_date: 2026-12-02T16:18:39.399Z
+access_date: 2026-12-02T23:28:57.990Z
+current_date: 2026-12-02T23:28:57.990Z
 ---
 
 The `ShareMenu` class creates [Share Menu](https://developer.apple.com/design/human-interface-guidelines/macos/extensions/share-extensions/) on macOS, which can be used to share information from the current context to apps, social media accounts, and other services.
@@ -16,7 +16,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=12.0.0 ``` ](https://github.com/electron/electron/pull/25629) | ```markdown API ADDED ``` |
 
 > Create share menu on macOS.
 
