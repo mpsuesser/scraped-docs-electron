@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/notifications
 title: "Notifications"
 description: ""
-access_date: 2026-11-10T21:16:50.361Z
-current_date: 2026-11-10T21:16:50.361Z
+access_date: 2026-12-02T04:36:19.147Z
+current_date: 2026-12-02T04:36:19.147Z
 ---
 
 Each operating system has its own mechanism to display notifications to users. Electron's notification APIs are cross-platform, but are different for each process type.
@@ -179,7 +179,7 @@ In production, Electron will also detect that Squirrel was used and will automat
 
 Windows allows for advanced notifications with custom templates, images, inputs, and action buttons.
 
-To send advanced notifications from the main process on Windows, use the [`toastXml`](../api/notification.md#notificationtoastxml-windows) option of the `Notification` constructor. This property accepts an XML string conforming to the Microsoft [Toast XML Schema](https://learn.microsoft.com/en-us/windows/apps/design/shell/tiles-and-notifications/toast-xml-schema) and supersedes other notification options.
+To send advanced notifications from the main process on Windows, use the [`toastXml`](../api/notification.md#notificationtoastxml-windows) option of the `Notification` constructor. This property accepts an XML string conforming to the Microsoft [Toast XML Schema](https://learn.microsoft.com/en-us/uwp/schemas/tiles/toastschema/schema-root) and supersedes other notification options.
 
 ```js
 const { Notification } = require('electron')

@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/structures/custom-scheme
 title: "Custom Scheme"
 description: ""
-access_date: 2026-08-03T19:38:49.815Z
-current_date: 2026-08-03T19:38:49.815Z
+access_date: 2026-12-02T04:36:19.147Z
+current_date: 2026-12-02T04:36:19.147Z
 ---
 
 - `scheme` string - Custom schemes to be registered with options.
@@ -13,7 +13,7 @@ current_date: 2026-08-03T19:38:49.815Z
 		- `bypassCSP` boolean (optional) - Default false.
 		- `allowServiceWorkers` boolean (optional) - Default false.
 		- `supportFetchAPI` boolean (optional) - Default false.
-		- `corsEnabled` boolean (optional) - Default false.
+		- `corsEnabled` boolean (optional) - Whether the scheme can be loaded across origins. When true, contents served over the scheme are readable from any origin, so only enable it for schemes whose contents are safe to expose. When false, the scheme can not be loaded across origins. Default false.
 		- `stream` boolean (optional) - Default false.
 		- `codeCache` boolean (optional) - Enable V8 code cache for the scheme, only works when `standard` is also set to true. Default false.
 		- `allowExtensions` boolean (optional) - Allow Chrome extensions to be used on pages served over this protocol. Default false.
