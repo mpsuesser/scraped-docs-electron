@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-packaging
 title: "Tutorial Packaging"
 description: ""
-access_date: 2026-10-21T07:43:23.286Z
-current_date: 2026-10-21T07:43:23.286Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 5** of the Electron tutorial.
 
@@ -48,7 +48,7 @@ Once the conversion script is done, Forge should have added a few scripts to you
 //...
 ```
 
-> **CLI documentation:**
+> **Note:**
 > 
 > For more information on `make` and other Forge APIs, check out the [Electron Forge CLI documentation](https://www.electronforge.io/cli#commands).
 
@@ -86,15 +86,15 @@ out/
 
 The distributable in the `out/make` folder should be ready to launch! You have now created your first bundled Electron application.
 
-> **Distributable formats:**
+> **Tip:**
 > 
 > Electron Forge can be configured to create distributables in different OS-specific formats (e.g. DMG, deb, MSI, etc.). See Forge's [Makers](https://www.electronforge.io/config/makers) documentation for all configuration options.
 
-> **Creating and adding application icons:**
+> **Tip:**
 > 
 > Setting custom application icons requires a few additions to your config. Check out [Forge's icon tutorial](https://www.electronforge.io/guides/create-and-add-icons) for more information.
 
-> **Packaging without Electron Forge:**
+> **Note:**
 > 
 > If you want to manually package your code, or if you're just interested understanding the mechanics behind packaging an Electron app, check out the full [Application Packaging](application-distribution.md) documentation.
 
@@ -106,7 +106,7 @@ Code signing is a security technology that you use to certify that a desktop app
 
 On macOS, code signing is done at the app packaging level. On Windows, distributable installers are signed instead. If you already have code signing certificates for Windows and macOS, you can set your credentials in your Forge configuration.
 
-> **Info:**
+> **Note:**
 > 
 > For more information on code signing, check out the [Signing macOS Apps](https://www.electronforge.io/guides/code-signing) guide in the Forge docs.
 

@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/updates
 title: "Updates"
 description: ""
-access_date: 2026-09-22T19:04:52.199Z
-current_date: 2026-09-22T19:04:52.199Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 There are several ways to provide automatic updates to your Electron application. The easiest and officially supported one is taking advantage of the built-in [Squirrel](https://github.com/Squirrel) framework and Electron's [autoUpdater](../api/auto-updater.md) module.
@@ -154,7 +154,7 @@ Once you've deployed your update server, you can instrument your app code to rec
 
 First, import the required modules in your main process code. The following code might vary for different server software, but it works like described when using [Hazel](https://github.com/vercel/hazel).
 
-> **Check your execution environment!:**
+> **Warning:**
 > 
 > Please ensure that the code below will only be executed in your packaged app, and not in development. You can use the [app.isPackaged](../api/app.md#appispackaged-readonly) API to check the environment.
 
@@ -210,7 +210,7 @@ autoUpdater.on('error', (message) => {
 })
 ```
 
-> **Handling updates manually:**
+> **Note:**
 > 
 > Because the requests made by autoUpdate aren't under your direct control, you may find situations that are difficult to handle (such as if the update server is behind authentication). The `url` field supports the `file://` protocol, which means that with some effort, you can sidestep the server-communication aspect of the process by loading your update from a local directory. [Here's an example of how this could work](https://github.com/electron/electron/issues/5020#issuecomment-477636990).
 

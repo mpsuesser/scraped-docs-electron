@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-adding-features
 title: "Tutorial Adding Features"
 description: ""
-access_date: 2026-09-15T17:17:25.445Z
-current_date: 2026-09-15T17:17:25.445Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 4** of the Electron tutorial.
 
@@ -25,7 +25,7 @@ On the other hand, Electron also provides a rich set of tools that allow you to 
 
 Electron's documentation has many tutorials to help you with more advanced topics and deeper operating system integrations. To get started, check out the [How-To Examples](examples.md) doc.
 
-> **Let us know if something is missing!:**
+> **Note:**
 > 
 > If you can't find what you are looking for, please let us know on [GitHub](https://github.com/electron/website/issues/new)!
 

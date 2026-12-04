@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/security
 title: "Security"
 description: ""
-access_date: 2026-12-03T10:22:04.572Z
-current_date: 2026-12-03T10:22:04.572Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Reporting security issues:**
+> **Note:**
 > 
 > For information on how to properly disclose an Electron vulnerability, see [SECURITY.md](https://github.com/electron/electron/blob/v45.6.1/SECURITY.md).
 > 
@@ -38,7 +38,7 @@ A security issue exists whenever you receive code from an untrusted source (e.g.
 > 
 > Under no circumstances should you load and execute remote code with Node.js integration enabled. Instead, use only local files (packaged together with your application) to execute Node.js code. To display remote content, use the [`<webview>`](../api/webview-tag.md) tag or a [`WebContentsView`](../api/web-contents-view.md) and make sure to disable the `nodeIntegration` and enable `contextIsolation`.
 
-> **Electron security warnings:**
+> **Note:**
 > 
 > Security warnings and recommendations are printed to the developer console. They only show up when the binary's name is Electron, indicating that a developer is currently looking at the console.
 > 
@@ -101,7 +101,7 @@ browserWindow.loadURL('https://example.com')
 
 ### 2\. Do not enable Node.js integration for remote content
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is the default behavior in Electron since 5.0.0.
 
@@ -149,7 +149,7 @@ When disabling Node.js integration, you can still expose APIs to your website th
 
 ### 3\. Enable Context Isolation
 
-> **Info:**
+> **Note:**
 > 
 > Context Isolation is the default behavior in Electron since 12.0.0.
 
@@ -161,13 +161,13 @@ Even when `nodeIntegration: false` is used, to truly enforce strong isolation an
 
 Beware that *disabling context isolation* for a renderer process by setting `nodeIntegration: true` *also disables process sandboxing* for that process. See section below.
 
-> **Info:**
+> **Note:**
 > 
 > For more information on what `contextIsolation` is and how to enable it please see our dedicated [Context Isolation](context-isolation.md) document.
 
 ### 4\. Enable process sandboxing
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is the default behavior in Electron since 20.0.0.
 > 
@@ -177,7 +177,7 @@ Beware that *disabling context isolation* for a renderer process by setting `nod
 
 [Sandboxing](https://chromium.googlesource.com/chromium/src/+/HEAD/docs/design/sandbox.md) is a Chromium feature that uses the operating system to significantly limit what renderer processes have access to. You should enable the sandbox in all renderers. Loading, reading or processing any untrusted content in an unsandboxed process, including the main process, is not advised.
 
-> **Info:**
+> **Note:**
 > 
 > For more information on what Process Sandboxing is and how to enable it please see our dedicated [Process Sandboxing](sandbox.md) document.
 
@@ -218,7 +218,7 @@ Note: `session.defaultSession` is only available after `app.whenReady` is called
 
 ### 6\. Do not disable webSecurity
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is Electron's default.
 
@@ -301,7 +301,7 @@ CSP's preferred delivery mechanism is an HTTP header. However, it is not possibl
 
 ### 8\. Do not enable allowRunningInsecureContent
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is Electron's default.
 
@@ -330,7 +330,7 @@ const mainWindow = new BrowserWindow({})
 
 ### 9\. Do not enable experimental features
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is Electron's default.
 
@@ -359,7 +359,7 @@ const mainWindow = new BrowserWindow({})
 
 ### 10\. Do not use enableBlinkFeatures
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is Electron's default.
 
@@ -386,7 +386,7 @@ const mainWindow = new BrowserWindow()
 
 ### 11\. Do not use allowpopups for WebViews
 
-> **Info:**
+> **Note:**
 > 
 > This recommendation is Electron's default.
 
@@ -637,6 +637,6 @@ contextBridge.exposeInMainWorld('electronAPI', {
 })
 ```
 
-> **Info:**
+> **Note:**
 > 
 > For more information on what `contextIsolation` is and how to use it to secure your app, please see the [Context Isolation](context-isolation.md) document.

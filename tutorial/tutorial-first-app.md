@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-first-app
 title: "Tutorial First App"
 description: ""
-access_date: 2026-10-21T21:57:29.759Z
-current_date: 2026-10-21T21:57:29.759Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 2** of the Electron tutorial.
 
@@ -16,7 +16,7 @@ In this part of the tutorial, you will learn how to set up your Electron project
 
 ## Setting up your project
 
-> **Avoid WSL:**
+> **Warning:**
 > 
 > If you are on a Windows machine, please do not use [Windows Subsystem for Linux](https://learn.microsoft.com/en-us/windows/wsl/about#what-is-wsl-2) (WSL) when following this tutorial as you will run into issues when trying to execute the application.
 
@@ -43,7 +43,7 @@ This command will prompt you to configure some fields in your package.json. Ther
 - *entry point* should be `main.js` (you will be creating that file soon).
 - *author*, *license*, and *description* can be any value, but will be necessary for [packaging](tutorial-packaging.md) later on.
 
-> **Install dependencies with a regular node\_modules folder:**
+> **Warning:**
 > 
 > Electron's packaging toolchain requires the `node_modules` folder to be physically on disk in the way that npm installs Node dependencies. By default, [Yarn Berry](https://yarnpkg.com/) and [pnpm](http://pnpm.io/) both use alternative installation strategies.
 > 
@@ -51,9 +51,9 @@ This command will prompt you to configure some fields in your package.json. Ther
 
 Then, install Electron into your app's **devDependencies**, which is the list of external development-only package dependencies not required in production.
 
-> **Why is Electron a dev dependency?:**
+> **Note:**
 > 
-> This may seem counter-intuitive since your production code is running Electron APIs. Under the hood, Electron's JavaScript API binds to a binary that contains its implementations. The packaging step for Electron handles the bundling of this binary, eliminating the need to specify it as a production dependency.
+> **Why is Electron a dev dependency?** This may seem counter-intuitive since your production code is running Electron APIs. Under the hood, Electron's JavaScript API binds to a binary that contains its implementations. The packaging step for Electron handles the bundling of this binary, eliminating the need to specify it as a production dependency.
 
 #### npm
 
@@ -86,7 +86,7 @@ Your package.json file should look something like this after initializing your p
 }
 ```
 
-> **Advanced Electron installation steps:**
+> **Note:**
 > 
 > If installing Electron directly fails, please refer to our [Advanced Installation](installation.md) documentation for instructions on download mirrors, proxies, and troubleshooting steps.
 
@@ -96,7 +96,7 @@ The [`.gitignore`](https://git-scm.com/docs/gitignore) file specifies which file
 
 ## Running an Electron app
 
-> **Further reading:**
+> **Tip:**
 > 
 > Read [Electron's process model](process-model.md) documentation to better understand how Electron's multiple processes work together.
 
@@ -215,7 +215,7 @@ In the first line, we are importing two Electron modules with CommonJS module sy
 > 
 > For more information, see the [Process Model docs](process-model.md#process-specific-module-aliases-typescript).
 
-> **ES Modules in Electron:**
+> **Note:**
 > 
 > [ECMAScript modules](https://nodejs.org/api/esm.html) (i.e. using `import` to load a module) are supported in Electron as of Electron 28. You can find more information about the state of ESM in Electron and how to use them in our app in [our ESM guide](esm.md).
 
@@ -246,7 +246,7 @@ Many of Electron's core modules are Node.js [event emitters](https://nodejs.org/
 
 In Electron, BrowserWindows can only be created after the app module's [`ready`](../api/app.md#event-ready) event is fired. You can wait for this event by using the [`app.whenReady()`](../api/app.md#appwhenready) API and calling `createWindow()` once its promise is fulfilled.
 
-> **Info:**
+> **Note:**
 > 
 > You typically listen to Node.js events by using an emitter's `.on` function.
 > 
@@ -267,7 +267,7 @@ Each web page your app displays in a window will run in a separate process calle
 
 Application windows behave differently on each operating system. Rather than enforce these conventions by default, Electron gives you the choice to implement them in your app code if you wish to follow them. You can implement basic window conventions by listening for events emitted by the app and BrowserWindow modules.
 
-> **Process-specific control flow:**
+> **Tip:**
 > 
 > Checking against Node's [`process.platform`](https://nodejs.org/api/process.html#process_process_platform) variable can help you to run code conditionally on certain platforms. Note that there are only three possible platforms that Electron can run in: `win32` (Windows), `linux` (Linux), and `darwin` (macOS).
 
@@ -405,11 +405,11 @@ What we have done in the `launch.json` file is to create 3 configurations:
 - `Renderer` is used to debug the renderer process. Because the main process is the one that creates the process, we have to "attach" to it (`"request": "attach"`) instead of creating a new one. The renderer process is a web one, so the debugger we have to use is `chrome`.
 - `Main + renderer` is a [compound task](https://code.visualstudio.com/Docs/editor/tasks#_compound-tasks) that executes the previous ones simultaneously.
 
-> **Caution:**
+> **Warning:**
 > 
 > Because we are attaching to a process in `Renderer`, it is possible that the first lines of your code will be skipped as the debugger will not have had enough time to connect before they are being executed. You can work around this by refreshing the page or setting a timeout before executing the code in development mode.
 
-> **Further reading:**
+> **Note:**
 > 
 > If you want to dig deeper in the debugging area, the following guides provide more information:
 > 

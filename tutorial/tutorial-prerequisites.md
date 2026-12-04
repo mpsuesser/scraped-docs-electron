@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-prerequisites
 title: "Tutorial Prerequisites"
 description: ""
-access_date: 2026-08-03T19:38:49.815Z
-current_date: 2026-08-03T19:38:49.815Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 1** of the Electron tutorial.
 
@@ -54,7 +54,7 @@ If you're unfamiliar with how Git works, we recommend reading GitHub's [Git guid
 
 We recommend that you create a local Git repository and publish it to GitHub before starting the tutorial, and commit your code after every step.
 
-> **Installing Git via GitHub Desktop:**
+> **Note:**
 > 
 > GitHub Desktop will install the latest version of Git on your system if you don't already have it installed.
 
@@ -75,7 +75,7 @@ $ npm -v
 8.7.0
 ```
 
-> **Caution:**
+> **Warning:**
 > 
 > Although you need Node.js installed locally to scaffold an Electron project, Electron **does not use your system's Node.js installation to run its code**. Instead, it comes bundled with its own Node.js runtime. This means that your end users do not need to install Node.js themselves as a prerequisite to running your app.
 > 

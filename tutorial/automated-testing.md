@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/automated-testing
 title: "Automated Testing"
 description: ""
-access_date: 2026-11-03T19:37:34.185Z
-current_date: 2026-11-03T19:37:34.185Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 Test automation is an efficient way of validating that your application code works as intended. While Electron doesn't actively maintain its own testing solution, this guide will go over a couple ways you can run end-to-end automated tests on your Electron app.
@@ -16,7 +16,7 @@ From [ChromeDriver - WebDriver for Chrome](https://sites.google.com/chromium.org
 
 There are a few ways that you can set up testing using WebDriver.
 
-> **Command-line argument parsing:**
+> **Warning:**
 > 
 > ChromeDriver adds its own command-line arguments when it launches Electron, such as `--enable-automation` and `--remote-debugging-port=0`. It can also add a positional startup URL such as `data:,`. These appear in `process.argv` alongside your application's arguments and can cause strict argument parsers, such as `yargs.strict()`, to reject the launch.
 > 
@@ -213,7 +213,7 @@ npm install --save-dev @playwright/test
 yarn add --dev @playwright/test
 ```
 
-> **Dependencies:**
+> **Warning:**
 > 
 > This tutorial was written with `@playwright/test@1.52.0`. Check out [Playwright's releases](https://playwright.dev/docs/release-notes) page to learn about changes that might affect the code below.
 
@@ -298,11 +298,11 @@ Running 1 test using 1 worker
   ✓  example.spec.js:4:1 › example test (1s)
 ```
 
-> **Info:**
+> **Note:**
 > 
 > Playwright Test will automatically run any files matching the `.*(test|spec)\.(js|ts|mjs)` regex. You can customize this match in the [Playwright Test configuration options](https://playwright.dev/docs/api/class-testconfig#test-config-test-match). It also works with TypeScript out of the box.
 
-> **Further reading:**
+> **Tip:**
 > 
 > Check out Playwright's documentation for the full [Electron](https://playwright.dev/docs/api/class-electron/) and [ElectronApplication](https://playwright.dev/docs/api/class-electronapplication) class APIs.
 

@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/esm
 title: "Esm"
 description: ""
-access_date: 2026-08-03T19:38:49.815Z
-current_date: 2026-08-03T19:38:49.815Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 ## Introduction
@@ -14,7 +14,7 @@ Chromium and Node.js have their own implementations of the ESM specification, an
 
 This document serves to outline the limitations of ESM in Electron and the differences between ESM in Electron and ESM in Node.js and Chromium.
 
-> **Info:**
+> **Note:**
 > 
 > This feature was added in `electron@28.0.0`.
 
@@ -59,7 +59,7 @@ app.whenReady().then(() => {
 })
 ```
 
-> **Transpiler translations:**
+> **Warning:**
 > 
 > JavaScript transpilers (e.g. Babel, TypeScript) have historically supported ES Module syntax before Node.js supported ESM imports by turning these calls to CommonJS `require` calls.
 > 

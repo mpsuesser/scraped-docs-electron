@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/notification
 title: "Notification"
 description: ""
-access_date: 2026-11-13T03:17:29.133Z
-current_date: 2026-11-13T03:17:29.133Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 > Create OS desktop notifications
@@ -178,7 +178,7 @@ Notification.removeGroup('chat-thread-1')
 
 Objects created with `new Notification` emit the following events:
 
-> **Info:**
+> **Note:**
 > 
 > Some events are only available on specific operating systems and are labeled as such.
 

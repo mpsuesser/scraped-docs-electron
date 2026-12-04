@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/ipc
 title: "Ipc"
 description: ""
-access_date: 2026-09-22T19:04:52.199Z
-current_date: 2026-09-22T19:04:52.199Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 Inter-process communication (IPC) is a key part of building feature-rich desktop applications in Electron. Because the main and renderer processes have different responsibilities in Electron's process model, IPC is the only way to perform many common tasks, such as calling a native API from your UI or triggering changes in your web contents from native menus.
@@ -140,7 +140,7 @@ app.whenReady().then(() => {
 
 The above `handleSetTitle` callback has two parameters: an [IpcMainEvent](../api/structures/ipc-main-event.md) structure and a `title` string. Whenever a message comes through the `set-title` channel, this function will find the BrowserWindow instance attached to the message sender and use the `win.setTitle` API on it.
 
-> **Info:**
+> **Note:**
 > 
 > Make sure you're loading the `index.html` and `preload.js` entry points for the following steps!
 
@@ -160,7 +160,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
 
 At this point, you'll be able to use the `window.electronAPI.setTitle()` function in the renderer process.
 
-> **Security warning:**
+> **Warning:**
 > 
 > We don't directly expose the whole `ipcRenderer.send` API for [security reasons](context-isolation.md#security-considerations). Make sure to limit the renderer's access to Electron APIs as much as possible.
 
@@ -286,7 +286,7 @@ btn.addEventListener('click', async () => {
 
 In the main process, we'll be creating a `handleFileOpen()` function that calls `dialog.showOpenDialog` and returns the value of the file path selected by the user. This function is used as a callback whenever an `ipcRenderer.invoke` message is sent through the `dialog:openFile` channel from the renderer process. The return value is then returned as a Promise to the original `invoke` call.
 
-> **A word on error handling:**
+> **Warning:**
 > 
 > Errors thrown through `handle` in the main process are not transparent as they are serialized and only the `message` property from the original error is provided to the renderer process. Please refer to [#24427](https://github.com/electron/electron/issues/24427) for details.
 
@@ -320,11 +320,11 @@ app.whenReady().then(() => {
 // ...
 ```
 
-> **On channel names:**
+> **Tip:**
 > 
 > The `dialog:` prefix on the IPC channel name has no effect on the code. It only serves as a namespace that helps with code readability.
 
-> **Info:**
+> **Note:**
 > 
 > Make sure you're loading the `index.html` and `preload.js` entry points for the following steps!
 
@@ -340,7 +340,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
 })
 ```
 
-> **Security warning:**
+> **Warning:**
 > 
 > We don't directly expose the whole `ipcRenderer.invoke` API for [security reasons](context-isolation.md#security-considerations). Make sure to limit the renderer's access to Electron APIs as much as possible.
 
@@ -383,11 +383,11 @@ In the above snippet, we listen for clicks on the `#btn` button, and call our `w
 
 The `ipcRenderer.invoke` API was added in Electron 7 as a developer-friendly way to tackle two-way IPC from the renderer process. However, a couple of alternative approaches to this IPC pattern exist.
 
-> **Avoid legacy approaches if possible:**
+> **Warning:**
 > 
 > We recommend using `ipcRenderer.invoke` whenever possible. The following two-way renderer-to-main patterns are documented for historical purposes.
 
-> **Info:**
+> **Note:**
 > 
 > For the following examples, we're calling `ipcRenderer` directly from the preload script to keep the code samples small.
 
@@ -589,7 +589,7 @@ For the purposes of the tutorial, it's important to note that the `click` handle
 click: () => mainWindow.webContents.send('update-counter', -1)
 ```
 
-> **Info:**
+> **Note:**
 > 
 > Make sure you're loading the `index.html` and `preload.js` entry points for the following steps!
 
@@ -607,11 +607,11 @@ contextBridge.exposeInMainWorld('electronAPI', {
 
 After loading the preload script, your renderer process should have access to the `window.electronAPI.onUpdateCounter()` listener function.
 
-> **Security warning:**
+> **Warning:**
 > 
 > We don't directly expose the whole `ipcRenderer.on` API for [security reasons](context-isolation.md#security-considerations). Make sure to limit the renderer's access to Electron APIs as much as possible. Also don't just pass the callback to `ipcRenderer.on` as this will leak `ipcRenderer` via `event.sender`. Use a custom handler that invokes the `callback` only with the desired arguments.
 
-> **Info:**
+> **Note:**
 > 
 > In the case of this minimal example, you can call `ipcRenderer.on` directly in the preload script rather than exposing it over the context bridge.
 > 

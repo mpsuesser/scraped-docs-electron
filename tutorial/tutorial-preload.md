@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-preload
 title: "Tutorial Preload"
 description: ""
-access_date: 2026-10-21T21:57:29.759Z
-current_date: 2026-10-21T21:57:29.759Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 3** of the Electron tutorial.
 
@@ -24,7 +24,7 @@ To bridge Electron's different process types together, we will need to use a spe
 
 A BrowserWindow's preload script runs in a context that has access to both the HTML DOM and a limited subset of Node.js and Electron APIs.
 
-> **Preload script sandboxing:**
+> **Note:**
 > 
 > From Electron 20 onwards, preload scripts are **sandboxed** by default and no longer have access to a full Node.js environment. Practically, this means that you have a `require` function that can only load the `electron` module (the renderer process modules), plus a reduced [`process`](../api/process.md) object and a `global` alias for `globalThis`. No Node.js built-in modules or Node.js globals are available.
 > 
@@ -71,7 +71,7 @@ app.whenReady().then(() => {
 })
 ```
 
-> **Info:**
+> **Note:**
 > 
 > There are two Node.js concepts that are used here:
 > 
@@ -219,7 +219,7 @@ contextBridge.exposeInMainWorld('versions', {
 })
 ```
 
-> **IPC security:**
+> **Warning:**
 > 
 > Notice how we wrap the `ipcRenderer.invoke('ping')` call in a helper function rather than expose the `ipcRenderer` module directly via context bridge. You **never** want to directly expose the entire `ipcRenderer` module via preload. This would give your renderer the ability to send arbitrary IPC messages to the main process, which becomes a powerful attack vector for malicious code.
 
@@ -257,7 +257,7 @@ const func = async () => {
 func()
 ```
 
-> **Info:**
+> **Note:**
 > 
 > For more in-depth explanations on using the `ipcRenderer` and `ipcMain` modules, check out the full [Inter-Process Communication](ipc.md) guide.
 

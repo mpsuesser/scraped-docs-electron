@@ -2,11 +2,11 @@
 url: https://www.electronjs.org/docs/latest/tutorial/tutorial-publishing-updating
 title: "Tutorial Publishing Updating"
 description: ""
-access_date: 2026-10-21T07:43:23.286Z
-current_date: 2026-10-21T07:43:23.286Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
-> **Follow along the tutorial:**
+> **Note:**
 > 
 > This is **part 6** of the Electron tutorial.
 
@@ -25,7 +25,7 @@ The Electron maintainers provide a free auto-updating service for open-source ap
 
 At this point, we'll assume that you have already pushed all your code to a public GitHub repository.
 
-> **Alternative update services:**
+> **Note:**
 > 
 > If you're using an alternate repository host (e.g. GitLab or Bitbucket) or if you need to keep your code repository private, please refer to our [step-by-step guide](updates.md) on hosting your own Electron update server.
 
@@ -77,7 +77,7 @@ module.exports = {
 }
 ```
 
-> **Drafting releases before publishing:**
+> **Tip:**
 > 
 > Notice that you have configured Forge to publish your release as a draft. This will allow you to see the release with its generated artifacts without actually publishing it to your end users. You can manually publish your releases via GitHub after writing release notes and double-checking that your distributables work.
 
@@ -118,7 +118,7 @@ By default, this will only publish a single distributable for your host operatin
 
 The name of this release will correspond to the `version` field in your project's package.json file.
 
-> **Tagging releases:**
+> **Tip:**
 > 
 > Optionally, you can also [tag your releases in Git](https://git-scm.com/book/en/v2/Git-Basics-Tagging) so that your release is associated with a labeled point in your code history. npm comes with a handy [`npm version`](https://docs.npmjs.com/cli/v8/commands/npm-version) command that can handle the version bumping and tagging for you.
 
@@ -168,6 +168,6 @@ Electron applications can self-update by pointing the autoUpdater module to an u
 
 If your application is not eligible for update.electronjs.org, you should instead deploy your own update server and configure the autoUpdater module yourself.
 
-> **🌟 You're done!:**
+> **Note:**
 > 
 > From here, you have officially completed our tutorial to Electron. Feel free to explore the rest of our docs and happy developing!

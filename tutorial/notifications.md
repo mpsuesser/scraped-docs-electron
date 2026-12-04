@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/notifications
 title: "Notifications"
 description: ""
-access_date: 2026-12-02T04:36:19.147Z
-current_date: 2026-12-02T04:36:19.147Z
+access_date: 2026-12-04T22:28:31.509Z
+current_date: 2026-12-04T22:28:31.509Z
 ---
 
 Each operating system has its own mechanism to display notifications to users. Electron's notification APIs are cross-platform, but are different for each process type.
@@ -171,7 +171,7 @@ Electron attempts to automate the work around the AppUserModelID and ToastActiva
 
 In production, Electron will also detect that Squirrel was used and will automatically call `app.setAppUserModelId()` with the correct value. During development, you may have to call [`app.setAppUserModelId()`](../api/app.md#appsetappusermodelidid-windows) yourself.
 
-> **Notifications in development:**
+> **Note:**
 > 
 > To quickly bootstrap notifications during development, adding `node_modules\electron\dist\electron.exe` to your Start Menu also does the trick. Navigate to the file in Explorer, right-click and 'Pin to Start Menu'. Then, call `app.setAppUserModelId(process.execPath)` in the main process to see notifications.
 
