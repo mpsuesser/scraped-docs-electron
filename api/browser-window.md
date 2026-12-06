@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/browser-window
 title: "Browser Window"
 description: ""
-access_date: 2026-12-03T19:54:49.979Z
-current_date: 2026-12-03T19:54:49.979Z
+access_date: 2026-12-06T20:41:05.448Z
+current_date: 2026-12-06T20:41:05.448Z
 ---
 
 > Create and control browser windows.
@@ -475,6 +475,18 @@ Calling `event.preventDefault()` will prevent the menu from being displayed.
 
 To convert `point` to DIP, use [`screen.screenToDipPoint(point)`](screen.md#screenscreentodippointpoint-windows-linux).
 
+#### Event: 'persisted-state-restored'
+
+Inherited from [`BaseWindow`](base-window.md#event-persisted-state-restored)
+
+Emitted after the persisted window state has been restored.
+
+Window state includes the window bounds (x, y, height, width) and display mode (maximized, fullscreen, kiosk).
+
+> **Note:**
+> 
+> This event is only emitted when [windowStatePersistence](structures/window-state-persistence.md) is enabled in [BaseWindowConstructorOptions](structures/base-window-options.md) or in [BrowserWindowConstructorOptions](structures/browser-window-options.md).
+
 ### Static Methods
 
 The `BrowserWindow` class has the following static methods:
@@ -508,6 +520,16 @@ Returns `BrowserWindow | null` - The window that owns the given `browserView`. I
 - `id` Integer
 
 Returns `BrowserWindow | null` - The window with the given `id`.
+
+#### BrowserWindow.clearPersistedState(name)
+
+Inherited from [`BaseWindow`](base-window.md#basewindowclearpersistedstatename)
+
+- `name` string - The window `name` to clear state for (see [BaseWindowConstructorOptions](structures/base-window-options.md)).
+
+Clears the saved state for a window with the given name. This removes all persisted window bounds, display mode, and work area information that was previously saved when `windowStatePersistence` was enabled.
+
+If the window `name` is empty or the window state doesn't exist, the method will log a warning.
 
 ### Instance Properties
 
@@ -656,6 +678,12 @@ A `string` property that defines an alternative title provided only to accessibi
 #### win.snapped Windows Readonly
 
 A `boolean` property that indicates whether the window is arranged via [Snap.](https://support.microsoft.com/en-us/windows/snap-your-windows-885a9b1e-a983-a3b1-16cd-c531795e6241)
+
+#### win.contentView
+
+Inherited from [`BaseWindow`](base-window.md#wincontentview)
+
+A `View` property for the content view of the window.
 
 ### Instance Methods
 
@@ -1721,3 +1749,17 @@ Returns `BrowserView[]` - a sorted by z-index array of all BrowserViews that hav
 On a window with Window Controls Overlay already enabled, this method updates the style of the title bar overlay.
 
 On Linux, the `symbolColor` is automatically calculated to have minimum accessible contrast to the `color` if not explicitly set.
+
+#### win.setContentView(view)
+
+Inherited from [`BaseWindow`](base-window.md#winsetcontentviewview)
+
+- `view` [View](view.md)
+
+Sets the content view of the window.
+
+#### win.getContentView()
+
+Inherited from [`BaseWindow`](base-window.md#wingetcontentview)
+
+Returns [`View`](view.md) - The content view of the window.
