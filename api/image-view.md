@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/image-view
 title: "Image View"
 description: ""
-access_date: 2026-12-06T20:41:05.448Z
-current_date: 2026-12-06T20:41:05.448Z
+access_date: 2026-12-09T16:55:33.856Z
+current_date: 2026-12-09T16:55:33.856Z
 ---
 
 > A View that displays an image.
@@ -201,3 +201,11 @@ Inherited from [`View`](view.md#viewsetvisiblevisible)
 Inherited from [`View`](view.md#viewgetvisible)
 
 Returns `boolean` - Whether the view should be drawn. Note that this is different from whether the view is visible on screen—it may still be obscured or out of view.
+
+#### image.setLayout(layoutConfig)
+
+Inherited from [`View`](view.md#viewsetlayoutlayoutconfig)
+
+Configures the layout for this view and any child views.
+
+- `layoutConfig` CalculatedLayoutConfig | FlexLayoutConfig - The layout configuration to use for child views.

@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/view
 title: "View"
 description: ""
-access_date: 2026-11-13T03:17:29.133Z
-current_date: 2026-11-13T03:17:29.133Z
+access_date: 2026-12-09T16:55:33.856Z
+current_date: 2026-12-09T16:55:33.856Z
 ---
 
 > Create and layout native views.
@@ -135,6 +135,12 @@ Examples of valid `color` values:
 #### view.getVisible()
 
 Returns `boolean` - Whether the view should be drawn. Note that this is different from whether the view is visible on screen—it may still be obscured or out of view.
+
+#### view.setLayout(layoutConfig)
+
+Configures the layout for this view and any child views.
+
+- `layoutConfig` CalculatedLayoutConfig | FlexLayoutConfig - The layout configuration to use for child views.
 
 ### Instance Properties
 
