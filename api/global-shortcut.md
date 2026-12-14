@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/global-shortcut
 title: "Global Shortcut"
 description: ""
-access_date: 2026-12-14T08:35:19.454Z
-current_date: 2026-12-14T08:35:19.454Z
+access_date: 2026-12-14T12:22:43.723Z
+current_date: 2026-12-14T12:22:43.723Z
 ---
 
 > Detect keyboard events when the application does not have keyboard focus.
@@ -149,7 +149,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=42.0.0 ``` ](https://github.com/electron/electron/pull/50425) | ```markdown API ADDED ``` |
 
 - `suspended` boolean - Whether global shortcut handling should be suspended.
 
@@ -163,6 +163,6 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=42.0.0 ``` ](https://github.com/electron/electron/pull/50425) | ```markdown API ADDED ``` |
 
 Returns `boolean` - Whether global shortcut handling is currently suspended.
