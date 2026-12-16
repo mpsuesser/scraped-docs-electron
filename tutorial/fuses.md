@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/tutorial/fuses
 title: "Fuses"
 description: ""
-access_date: 2026-12-09T16:55:33.856Z
-current_date: 2026-12-09T16:55:33.856Z
+access_date: 2026-12-16T19:54:57.697Z
+current_date: 2026-12-16T19:54:57.697Z
 ---
 
 > Package time feature toggles
@@ -131,6 +131,8 @@ When the fuse is disabled V8 will use explicit bound checks in the generated Web
 - In turn, these extra nodes lead to lots of extra code being generated, making WebAssembly modules bigger than they ideally should be.
 - This extra code, particularly the compare and branch before every memory reference, incurs a significant runtime cost.
 
+The fuse also applies to processes run with `ELECTRON_RUN_AS_NODE`. When it is disabled, those processes reject Node.js's `--no-disable-wasm-trap-handler` flag and exit with code 9.
+
 ## How do I flip fuses?
 
 ### The easy way
@@ -188,4 +190,4 @@ Somewhere in the Electron binary, there will be a sequence of bytes that look li
 
 To flip a fuse, you find its position in the fuse wire and change it to "0" or "1" depending on the state you'd like.
 
-You can view the current schema [here](https://github.com/electron/electron/blob/v45.7.0/build/fuses/fuses.json5).
+You can view the current schema [here](https://github.com/electron/electron/blob/v45.8.0/build/fuses/fuses.json5).
