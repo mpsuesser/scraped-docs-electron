@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/image-view
 title: "Image View"
 description: ""
-access_date: 2027-01-01T16:21:07.838Z
-current_date: 2027-01-01T16:21:07.838Z
+access_date: 2027-01-02T00:19:05.760Z
+current_date: 2027-01-02T00:19:05.760Z
 ---
 
 > A View that displays an image.
@@ -43,7 +43,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=37.0.0 ``` ](https://github.com/electron/electron/pull/46760)[ ```markdown ^36.4.0 ``` ](https://github.com/electron/electron/pull/46760) | ```markdown API ADDED ``` |
 
 > A View that displays an image.
 
@@ -63,7 +63,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=37.0.0 ``` ](https://github.com/electron/electron/pull/46760)[ ```markdown ^36.4.0 ``` ](https://github.com/electron/electron/pull/46760) | ```markdown API ADDED ``` |
 
 Creates an ImageView.
 
@@ -93,7 +93,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=37.0.0 ``` ](https://github.com/electron/electron/pull/46760)[ ```markdown ^36.4.0 ``` ](https://github.com/electron/electron/pull/46760) | ```markdown API ADDED ``` |
 
 - `image` NativeImage
 

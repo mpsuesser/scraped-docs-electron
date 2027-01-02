@@ -2,8 +2,8 @@
 url: https://www.electronjs.org/docs/latest/api/web-frame
 title: "Web Frame"
 description: ""
-access_date: 2027-01-01T16:21:07.838Z
-current_date: 2027-01-01T16:21:07.838Z
+access_date: 2027-01-02T00:19:05.760Z
+current_date: 2027-01-02T00:19:05.760Z
 ---
 
 > Customize the rendering of the current web page.
@@ -184,7 +184,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=45.0.0 ``` ](https://github.com/electron/electron/pull/50633) | ```markdown API ADDED ``` |
 
 Returns `Integer[]` - The IDs of isolated worlds that currently exist for this frame. This does not include the main world (ID `0`) or Electron's preload world (ID `999`).
 
@@ -285,7 +285,7 @@ History
 
 | Version(s) | Changes |
 | --- | --- |
-| ```markdown None ``` | ```markdown API ADDED ``` |
+| [ ```markdown >=45.0.0 ``` ](https://github.com/electron/electron/pull/50633) | ```markdown API ADDED ``` |
 
 Returns:
 
